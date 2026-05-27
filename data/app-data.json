@@ -1,0 +1,973 @@
+{
+  "meta": {
+    "revision": 595,
+    "updatedAt": "2026-05-27T19:21:32.706Z"
+  },
+  "settings": {
+    "quarterStartMonth": 2,
+    "quarterBaseColor": "#b5b5b5",
+    "defaultViewStart": "2026-05-01",
+    "defaultViewEnd": "2026-10-31",
+    "updatedAt": "2026-05-25T23:27:59.013Z",
+    "holidays": [
+      "2026-05-25",
+      "2026-06-19",
+      "2026-07-03",
+      "2026-08-07",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25"
+    ]
+  },
+  "managers": [
+    {
+      "id": "mgr-adam",
+      "name": "Adam",
+      "color": "#b0827d",
+      "updatedAt": "2026-05-25T23:28:23.759Z",
+      "showOnTimeline": false
+    },
+    {
+      "id": "mgr-priya",
+      "name": "Vinita",
+      "color": "#8b5cf6",
+      "updatedAt": "2026-05-25T23:28:28.191Z",
+      "showOnTimeline": false
+    }
+  ],
+  "engineers": [
+    {
+      "id": "eng-jacob",
+      "name": "Jacob",
+      "color": "#6c897f",
+      "updatedAt": "2026-05-22T16:16:37.542Z"
+    },
+    {
+      "id": "eng-son",
+      "name": "Son",
+      "color": "#a6a8c5",
+      "updatedAt": "2026-05-22T16:16:53.473Z"
+    },
+    {
+      "id": "eng-nan",
+      "name": "Nan",
+      "color": "#98b592",
+      "updatedAt": "2026-05-25T04:19:23.378Z"
+    },
+    {
+      "id": "eng-louis",
+      "name": "Louis",
+      "color": "#caa0bc",
+      "updatedAt": "2026-05-22T16:17:54.753Z"
+    },
+    {
+      "id": "eng-vu",
+      "name": "Vu",
+      "color": "#b294bc",
+      "updatedAt": "2026-05-22T16:17:58.502Z",
+      "managerId": "mgr-adam"
+    },
+    {
+      "id": "eng-kk",
+      "name": "KK",
+      "color": "#aba187",
+      "updatedAt": "2026-05-22T16:18:01.856Z",
+      "managerId": "mgr-adam"
+    },
+    {
+      "id": "eng-george",
+      "name": "George",
+      "color": "#8caab1",
+      "updatedAt": "2026-05-22T16:18:05.250Z"
+    },
+    {
+      "id": "eng-tim",
+      "name": "Tim",
+      "color": "#ab8c8c",
+      "updatedAt": "2026-05-22T16:18:09.479Z"
+    },
+    {
+      "id": "eng-anoop",
+      "name": "Anoop",
+      "color": "#94b8a1",
+      "updatedAt": "2026-05-22T16:18:12.396Z"
+    },
+    {
+      "id": "95d51804-7ad9-4d16-a914-f2a2b22dacda",
+      "name": "Haider",
+      "color": "#19b34f",
+      "managerId": "mgr-priya",
+      "updatedAt": "2026-05-25T03:46:47.455Z"
+    },
+    {
+      "id": "c454b2b0-383b-44db-9343-4a8829a7ce28",
+      "name": "Anny",
+      "color": "#7e6fb8",
+      "managerId": "mgr-priya",
+      "updatedAt": "2026-05-25T03:46:50.603Z"
+    }
+  ],
+  "initiatives": [
+    {
+      "id": "init-parental",
+      "managerId": "mgr-adam",
+      "name": "Parental Leave Coverage",
+      "color": "#efeafe"
+    },
+    {
+      "id": "init-center",
+      "managerId": "mgr-adam",
+      "name": "Sub Center Payment",
+      "color": "#d9f7e5"
+    },
+    {
+      "id": "init-directs",
+      "managerId": "mgr-adam",
+      "name": "Self Serve Upgrade for Directs",
+      "color": "#dfe7ff"
+    },
+    {
+      "id": "init-trial",
+      "managerId": "mgr-adam",
+      "name": "Trial Overhaul M4",
+      "color": "#fde7f6"
+    },
+    {
+      "id": "init-unlimited",
+      "managerId": "mgr-adam",
+      "name": "Unlimited Trial Plan",
+      "color": "#efe7ff",
+      "updatedAt": "2026-05-22T16:31:18.667Z"
+    },
+    {
+      "id": "init-churn",
+      "managerId": "mgr-adam",
+      "name": "Partial Churn",
+      "color": "#fff5cd",
+      "updatedAt": "2026-05-22T16:31:20.947Z"
+    },
+    {
+      "id": "init-multi",
+      "managerId": "mgr-adam",
+      "name": "Multi-account/Enterprise Credit",
+      "color": "#dff4fb"
+    },
+    {
+      "id": "init-cancel",
+      "managerId": "mgr-adam",
+      "name": "Self Serve Cancel for Directs",
+      "color": "#d7f5e7"
+    },
+    {
+      "id": "1f1b4c4c-0f4a-42fe-bd4d-9950323547a7",
+      "managerId": "mgr-adam",
+      "name": "New Initiative",
+      "color": "#eef4ff",
+      "updatedAt": "2026-05-22T16:52:23.257Z"
+    },
+    {
+      "id": "9223fb40-2c5b-4985-93bf-4996c76e5b73",
+      "name": "Multi-account/Enterprise Credit",
+      "color": "#ab8c8c"
+    },
+    {
+      "id": "77cede2f-d2a8-41c6-a5c7-f8c836c79f03",
+      "name": "Partial Churn M2",
+      "color": "#aba187"
+    },
+    {
+      "id": "c27bd3ae-427f-45bc-8f5d-a0796ccc975d",
+      "name": "TEST",
+      "color": "#caa0bc"
+    },
+    {
+      "id": "37bfc66f-19be-4d3a-8d85-591345c91a7c",
+      "name": "NEW INITIATIVE",
+      "color": "#a6a8c5"
+    },
+    {
+      "id": "4004e098-51ae-4374-860b-b1ae4c9ffe34",
+      "name": "ALL INITIATIVES",
+      "color": "#86efac"
+    },
+    {
+      "id": "b5e81d2d-d6a4-46d2-99c4-baf987e60516",
+      "name": "ALL INITIATIVES",
+      "color": "#86efac"
+    },
+    {
+      "id": "6251ae1c-fff9-47d1-82f7-d82acdd5ddfd",
+      "name": "On Call",
+      "color": "#b0827d"
+    },
+    {
+      "id": "ca3665f9-d982-4113-822a-add689f3e706",
+      "name": "What's In My Plan/Next Best Action",
+      "color": "#827878",
+      "updatedAt": "2026-05-27T17:59:34.035Z"
+    },
+    {
+      "id": "025f2f48-bbbe-4d30-b9d3-ef90e9f7f676",
+      "name": "Payment Method Phase 2",
+      "color": "#b0827d"
+    },
+    {
+      "id": "6bf6d7e8-c0c3-468c-bade-d95fa9b38821",
+      "name": "TEST",
+      "color": "#b0827d"
+    },
+    {
+      "id": "36fea8fd-6d56-4aa2-a70d-ed60520a7ea2",
+      "name": "Next Best Action",
+      "color": "#c1a29f",
+      "updatedAt": "2026-05-26T19:26:52.895Z"
+    }
+  ],
+  "itemTypes": [
+    {
+      "id": "type-initiative",
+      "name": "Initiative",
+      "color": "#fcfdfd",
+      "height": 42,
+      "transparency": 0.7,
+      "kind": "range",
+      "updatedAt": "2026-05-26T21:41:34.310Z"
+    },
+    {
+      "id": "type-phase",
+      "name": "SIT",
+      "color": "#b7ff59",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "range",
+      "updatedAt": "2026-05-27T18:00:57.797Z"
+    },
+    {
+      "id": "type-pto",
+      "name": "Out Of Office",
+      "color": "#ff5a5f",
+      "height": 24,
+      "transparency": 0.7,
+      "kind": "range",
+      "updatedAt": "2026-05-27T18:00:33.489Z"
+    },
+    {
+      "id": "fe205dd2-fbce-4966-b459-89777d6b9ce6",
+      "name": "On Call",
+      "color": "#c4b5fd",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "range",
+      "updatedAt": "2026-05-26T21:41:55.128Z"
+    },
+    {
+      "id": "e535ec95-79c3-4ae6-be3b-94395ee51bab",
+      "name": "UAT",
+      "color": "#ecf9a9",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "range",
+      "updatedAt": "2026-05-26T21:41:56.709Z"
+    },
+    {
+      "id": "8b020ede-6847-4b7f-8555-c77ae8e8b876",
+      "name": "Code Complete",
+      "color": "#ad0000",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "point",
+      "updatedAt": "2026-05-27T15:59:55.378Z"
+    },
+    {
+      "id": "e9ef0658-8ed2-4ef9-98b4-88660dcd5632",
+      "name": "Req's Review",
+      "color": "#0d0c0d",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "point",
+      "updatedAt": "2026-05-27T15:49:50.947Z"
+    },
+    {
+      "id": "66100a00-5a3a-4fbb-8be3-228957a8697e",
+      "name": "UX Review",
+      "color": "#030303",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "point",
+      "updatedAt": "2026-05-27T15:49:52.230Z"
+    },
+    {
+      "id": "aec8243d-5198-4002-a066-89fd07cb6d08",
+      "name": "Design",
+      "color": "#bea541",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "range",
+      "updatedAt": "2026-05-26T21:42:07.214Z"
+    },
+    {
+      "id": "00ce0daf-12a9-4d7c-8ddc-5decee05382e",
+      "name": "Architecture",
+      "color": "#d355c2",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "range",
+      "updatedAt": "2026-05-26T21:42:08.428Z"
+    },
+    {
+      "id": "d44f0784-b848-4691-8dae-940221514ed2",
+      "name": "Implementation",
+      "color": "#6252da",
+      "height": 30,
+      "transparency": 0.7,
+      "kind": "range",
+      "updatedAt": "2026-05-26T21:42:09.861Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "item-jacob-pto",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-jacob",
+      "initiativeId": "init-parental",
+      "typeId": "type-pto",
+      "title": "Leave",
+      "startDate": "2026-04-30",
+      "endDate": "2026-09-04",
+      "zIndex": 30,
+      "updatedAt": "2026-05-26T21:12:06.434Z",
+      "color": "#ff5a5f",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "item-jacob-holiday",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-jacob",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "",
+      "startDate": "2026-12-21",
+      "endDate": "2027-01-01",
+      "zIndex": 40,
+      "color": "#ff5a5f",
+      "updatedAt": "2026-05-26T21:19:31.832Z"
+    },
+    {
+      "id": "item-son-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-son",
+      "initiativeId": "init-center",
+      "typeId": "type-initiative",
+      "title": "Sub Center Payment",
+      "startDate": "2026-04-01",
+      "endDate": "2026-05-28",
+      "zIndex": 10,
+      "updatedAt": "2026-05-25T04:18:50.357Z"
+    },
+    {
+      "id": "item-son-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-son",
+      "initiativeId": "init-center",
+      "typeId": "type-phase",
+      "title": "SIT",
+      "startDate": "2026-05-24",
+      "endDate": "2026-06-03",
+      "zIndex": 20,
+      "updatedAt": "2026-05-27T17:59:34.028Z",
+      "color": "#b7ff59",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "item-son-pto",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-son",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "Vietnam",
+      "startDate": "2026-05-15",
+      "endDate": "2026-06-24",
+      "zIndex": 29,
+      "updatedAt": "2026-05-27T17:59:34.040Z",
+      "color": "#ff5a5f",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "item-nan-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "init-directs",
+      "typeId": "type-initiative",
+      "title": "Self Serve Upgrade for Directs",
+      "startDate": "2026-05-01",
+      "endDate": "2026-08-19",
+      "zIndex": 10,
+      "updatedAt": "2026-05-21T23:04:52.270Z"
+    },
+    {
+      "id": "item-nan-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "",
+      "typeId": "type-phase",
+      "title": "",
+      "startDate": "2026-07-09",
+      "endDate": "2026-07-30",
+      "zIndex": 25,
+      "updatedAt": "2026-05-22T18:23:24.278Z",
+      "color": "#b7ff59"
+    },
+    {
+      "id": "item-louis-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "initiativeId": "init-trial",
+      "typeId": "type-initiative",
+      "title": "Trial Overhaul M4",
+      "startDate": "2026-05-01",
+      "endDate": "2026-06-12",
+      "zIndex": 10,
+      "updatedAt": "2026-05-25T04:04:10.474Z"
+    },
+    {
+      "id": "item-louis-uat",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "initiativeId": "",
+      "typeId": "type-phase",
+      "title": "SIT",
+      "startDate": "2026-05-26",
+      "endDate": "2026-06-04",
+      "zIndex": 25,
+      "updatedAt": "2026-05-27T19:21:32.705Z",
+      "color": "#b7ff59",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "item-louis-pto",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "OOO",
+      "startDate": "2026-06-15",
+      "endDate": "2026-07-02",
+      "zIndex": 30,
+      "updatedAt": "2026-05-25T22:43:43.434Z",
+      "color": "#ff5a5f"
+    },
+    {
+      "id": "item-vu-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-vu",
+      "initiativeId": "init-unlimited",
+      "typeId": "type-initiative",
+      "title": "Unlimited Trial Plan",
+      "startDate": "2026-05-01",
+      "endDate": "2026-07-15",
+      "zIndex": 10
+    },
+    {
+      "id": "item-vu-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-vu",
+      "initiativeId": "",
+      "typeId": "type-phase",
+      "title": "",
+      "startDate": "2026-05-26",
+      "endDate": "2026-06-08",
+      "zIndex": 20,
+      "color": "#b7ff59",
+      "updatedAt": "2026-05-22T18:23:36.957Z"
+    },
+    {
+      "id": "item-kk-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-kk",
+      "initiativeId": "init-churn",
+      "typeId": "type-initiative",
+      "title": "Partial Churn",
+      "startDate": "2026-05-01",
+      "endDate": "2026-06-26",
+      "zIndex": 10,
+      "updatedAt": "2026-05-22T18:06:57.906Z"
+    },
+    {
+      "id": "item-kk-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-kk",
+      "initiativeId": "",
+      "typeId": "type-phase",
+      "title": "SIT",
+      "startDate": "2026-06-09",
+      "endDate": "2026-06-22",
+      "zIndex": 25,
+      "updatedAt": "2026-05-27T19:21:32.702Z",
+      "color": "#b7ff59",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "item-george-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "init-multi",
+      "typeId": "type-initiative",
+      "title": "Multi-account/Enterprise Credit",
+      "startDate": "2026-03-01",
+      "endDate": "2026-07-31",
+      "zIndex": 10,
+      "updatedAt": "2026-05-26T19:20:33.188Z",
+      "color": "#8caab1"
+    },
+    {
+      "id": "item-george-pto",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "Europe",
+      "startDate": "2026-05-08",
+      "endDate": "2026-05-25",
+      "zIndex": 20,
+      "updatedAt": "2026-05-25T04:21:42.852Z",
+      "color": "#ff5a5f"
+    },
+    {
+      "id": "item-george-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "",
+      "typeId": "type-phase",
+      "title": "",
+      "startDate": "2026-06-05",
+      "endDate": "2026-07-02",
+      "zIndex": 25,
+      "updatedAt": "2026-05-26T20:06:08.813Z",
+      "color": "#b7ff59",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "item-george-uat",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "",
+      "typeId": "e535ec95-79c3-4ae6-be3b-94395ee51bab",
+      "title": "",
+      "startDate": "2026-07-03",
+      "endDate": "2026-07-17",
+      "zIndex": 26,
+      "updatedAt": "2026-05-26T19:20:39.556Z",
+      "color": "#f9a8d4"
+    },
+    {
+      "id": "item-anoop-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-anoop",
+      "initiativeId": "init-cancel",
+      "typeId": "type-initiative",
+      "title": "Self Serve Cancel for Directs",
+      "startDate": "2026-05-13",
+      "endDate": "2026-09-04",
+      "zIndex": 10,
+      "updatedAt": "2026-05-21T23:01:22.950Z"
+    },
+    {
+      "id": "item-anoop-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-anoop",
+      "initiativeId": "",
+      "typeId": "type-phase",
+      "title": "",
+      "startDate": "2026-08-01",
+      "endDate": "2026-08-31",
+      "zIndex": 30,
+      "updatedAt": "2026-05-22T18:23:29.905Z",
+      "color": "#b7ff59"
+    },
+    {
+      "id": "5b387e06-ba63-4648-9e71-e7da6a7fd648",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-tim",
+      "initiativeId": "9223fb40-2c5b-4985-93bf-4996c76e5b73",
+      "typeId": "type-initiative",
+      "title": "Multi-account/Enterprise Credit",
+      "startDate": "2026-02-02",
+      "endDate": "2026-07-31",
+      "color": "#ab8c8c",
+      "zIndex": 41,
+      "updatedAt": "2026-05-26T20:59:54.656Z",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "1dde76c9-7e7f-4fea-864c-40e05fa2950e",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "",
+      "typeId": "fe205dd2-fbce-4966-b459-89777d6b9ce6",
+      "title": "",
+      "startDate": "2026-06-01",
+      "endDate": "2026-06-05",
+      "color": "#c4b5fd",
+      "zIndex": 42,
+      "updatedAt": "2026-05-27T17:59:34.048Z",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "acd549e7-1217-45d0-8cfd-cd098e2848f4",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-tim",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-25",
+      "color": "#ff5a5f",
+      "zIndex": 43,
+      "updatedAt": "2026-05-22T18:57:57.906Z"
+    },
+    {
+      "id": "82f8a9d0-e8c3-4953-9505-abc905338e7f",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-tim",
+      "initiativeId": "",
+      "typeId": "type-phase",
+      "title": "SIT",
+      "startDate": "2026-06-05",
+      "endDate": "2026-07-02",
+      "color": "#b7ff59",
+      "zIndex": 44,
+      "updatedAt": "2026-05-27T19:21:32.706Z",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "612c0cdc-79c2-4ad8-bf8c-968f4f03accf",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-tim",
+      "initiativeId": "",
+      "typeId": "e535ec95-79c3-4ae6-be3b-94395ee51bab",
+      "title": "",
+      "startDate": "2026-07-03",
+      "endDate": "2026-07-17",
+      "color": "#ecf9a9",
+      "zIndex": 45,
+      "updatedAt": "2026-05-26T19:20:42.256Z"
+    },
+    {
+      "id": "5990d942-e910-4bf5-ac86-d436ce4009ff",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "",
+      "typeId": "e535ec95-79c3-4ae6-be3b-94395ee51bab",
+      "title": "",
+      "startDate": "2026-08-03",
+      "endDate": "2026-08-14",
+      "color": "#f9a8d4",
+      "zIndex": 46,
+      "updatedAt": "2026-05-22T19:04:22.774Z"
+    },
+    {
+      "id": "b85fccef-a02a-4bce-8992-e309c65f11cb",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-anoop",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "Cruise",
+      "startDate": "2026-07-01",
+      "endDate": "2026-07-05",
+      "color": "#ff5a5f",
+      "zIndex": 47,
+      "updatedAt": "2026-05-25T04:19:52.560Z"
+    },
+    {
+      "id": "212e0e37-9273-49b9-904c-cdcf41d86210",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "init-directs",
+      "typeId": "8b020ede-6847-4b7f-8555-c77ae8e8b876",
+      "title": "CODE COMPLETE",
+      "startDate": "2026-06-19",
+      "endDate": "2026-06-19",
+      "color": "#971132",
+      "zIndex": 49,
+      "updatedAt": "2026-05-25T04:01:19.681Z"
+    },
+    {
+      "id": "436a9420-156f-4770-8c63-f06e197a452d",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "initiativeId": "",
+      "typeId": "e535ec95-79c3-4ae6-be3b-94395ee51bab",
+      "title": "",
+      "startDate": "2026-06-05",
+      "endDate": "2026-06-12",
+      "color": "#f9a8d4",
+      "zIndex": 50,
+      "updatedAt": "2026-05-25T04:04:39.531Z"
+    },
+    {
+      "id": "b0cfb48f-9532-44c0-8722-9af8499021ae",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "init-directs",
+      "typeId": "type-pto",
+      "title": "",
+      "startDate": "2026-05-25",
+      "endDate": "2026-05-29",
+      "color": "#ff5a5f",
+      "zIndex": 52,
+      "updatedAt": "2026-05-26T19:19:45.253Z",
+      "managerTimelineId": "",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "bee9cb29-c43c-46c5-9f85-856c1d675842",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "New Item",
+      "startDate": "2026-07-20",
+      "endDate": "2026-07-24",
+      "color": "#ff5a5f",
+      "zIndex": 53,
+      "updatedAt": "2026-05-25T22:53:07.572Z"
+    },
+    {
+      "id": "ecad9292-50fb-4d81-8aa2-6303146e3d4b",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "New Item",
+      "startDate": "2026-09-07",
+      "endDate": "2026-09-11",
+      "color": "#ff5a5f",
+      "zIndex": 55,
+      "updatedAt": "2026-05-25T22:55:50.481Z"
+    },
+    {
+      "id": "5872f6b3-aee7-402d-8ad5-bb13d79475df",
+      "managerId": "mgr-adam",
+      "engineerId": "manager:mgr-adam",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "Europe",
+      "startDate": "2026-07-31",
+      "endDate": "2026-08-14",
+      "color": "#ff5a5f",
+      "zIndex": 56,
+      "updatedAt": "2026-05-25T23:12:07.471Z"
+    },
+    {
+      "id": "dee3bd23-af8e-4a43-b683-cb8dbf230ae0",
+      "managerId": "mgr-adam",
+      "engineerId": "",
+      "managerTimelineId": "mgr-adam",
+      "initiativeId": "",
+      "typeId": "type-pto",
+      "title": "Europe",
+      "startDate": "2026-07-31",
+      "endDate": "2026-08-14",
+      "color": "#ff5a5f",
+      "zIndex": 57,
+      "updatedAt": "2026-05-25T23:13:35.598Z"
+    },
+    {
+      "id": "26807822-e809-4246-9204-41d22c35e4f6",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-kk",
+      "managerTimelineId": "",
+      "initiativeId": "",
+      "typeId": "8b020ede-6847-4b7f-8555-c77ae8e8b876",
+      "title": "Code Complete",
+      "startDate": "2026-06-05",
+      "endDate": "2026-06-01",
+      "color": "#000000",
+      "zIndex": 58,
+      "updatedAt": "2026-05-26T22:13:04.407Z",
+      "unassignedManagerId": ""
+    },
+    {
+      "id": "f1124a5e-7b74-4546-8c3b-cb0a57830efc",
+      "managerId": "mgr-adam",
+      "engineerId": "",
+      "managerTimelineId": "",
+      "unassignedManagerId": "mgr-adam",
+      "initiativeId": "ca3665f9-d982-4113-822a-add689f3e706",
+      "typeId": "type-initiative",
+      "title": "WIMP",
+      "startDate": "2026-05-11",
+      "endDate": "2026-10-16",
+      "color": "#827878",
+      "zIndex": 59,
+      "updatedAt": "2026-05-27T17:59:34.142Z"
+    },
+    {
+      "id": "a3af0227-74dd-4014-b822-74dbc0e6f67d",
+      "managerId": "mgr-adam",
+      "engineerId": "",
+      "managerTimelineId": "",
+      "unassignedManagerId": "mgr-adam",
+      "initiativeId": "ca3665f9-d982-4113-822a-add689f3e706",
+      "typeId": "e9ef0658-8ed2-4ef9-98b4-88660dcd5632",
+      "title": "",
+      "startDate": "2026-05-27",
+      "endDate": "2026-05-27",
+      "color": "#5a0232",
+      "zIndex": 60,
+      "updatedAt": "2026-05-26T16:52:44.004Z"
+    },
+    {
+      "id": "7a35e501-734c-4ee9-a449-3ab86c5f3acc",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-vu",
+      "managerTimelineId": "",
+      "unassignedManagerId": "",
+      "initiativeId": "init-unlimited",
+      "typeId": "66100a00-5a3a-4fbb-8be3-228957a8697e",
+      "title": "UX Review",
+      "startDate": "2026-05-29",
+      "endDate": "2026-06-10",
+      "color": "#030303",
+      "zIndex": 63,
+      "updatedAt": "2026-05-26T22:47:22.239Z"
+    },
+    {
+      "id": "c7dd0381-5166-420c-8118-a07701d3a0d1",
+      "managerId": "mgr-adam",
+      "engineerId": "",
+      "managerTimelineId": "",
+      "unassignedManagerId": "mgr-adam",
+      "initiativeId": "ca3665f9-d982-4113-822a-add689f3e706",
+      "typeId": "00ce0daf-12a9-4d7c-8ddc-5decee05382e",
+      "title": "Arch",
+      "startDate": "2026-06-03",
+      "endDate": "2026-06-16",
+      "color": "#d355c2",
+      "zIndex": 64,
+      "updatedAt": "2026-05-27T16:03:54.977Z"
+    },
+    {
+      "id": "ba412a10-1826-4668-9048-19bc5758bebd",
+      "managerId": "mgr-adam",
+      "engineerId": "",
+      "managerTimelineId": "",
+      "unassignedManagerId": "mgr-adam",
+      "initiativeId": "ca3665f9-d982-4113-822a-add689f3e706",
+      "typeId": "d44f0784-b848-4691-8dae-940221514ed2",
+      "title": "Coding",
+      "startDate": "2026-06-29",
+      "endDate": "2026-09-04",
+      "color": "#6252da",
+      "zIndex": 65,
+      "updatedAt": "2026-05-26T21:39:46.304Z"
+    },
+    {
+      "id": "a072c7b4-ea18-431a-9320-cbff4e3aa742",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "managerTimelineId": "",
+      "unassignedManagerId": "",
+      "initiativeId": "init-trial",
+      "typeId": "d44f0784-b848-4691-8dae-940221514ed2",
+      "title": "Coding",
+      "startDate": "2026-05-04",
+      "endDate": "2026-05-25",
+      "color": "#6252da",
+      "zIndex": 66,
+      "updatedAt": "2026-05-26T21:10:45.302Z"
+    },
+    {
+      "id": "df73a1f6-09de-4590-941d-15cbe2b9f07f",
+      "managerId": "mgr-adam",
+      "engineerId": "",
+      "managerTimelineId": "",
+      "unassignedManagerId": "mgr-adam",
+      "initiativeId": "ca3665f9-d982-4113-822a-add689f3e706",
+      "typeId": "e535ec95-79c3-4ae6-be3b-94395ee51bab",
+      "title": "",
+      "startDate": "2026-10-05",
+      "endDate": "2026-10-09",
+      "color": "#ecf9a9",
+      "zIndex": 67,
+      "updatedAt": "2026-05-26T21:40:08.090Z"
+    },
+    {
+      "id": "81cb2d31-45be-4eb4-bebc-3af600c854cc",
+      "managerId": "mgr-adam",
+      "engineerId": "",
+      "managerTimelineId": "",
+      "unassignedManagerId": "mgr-adam",
+      "initiativeId": "ca3665f9-d982-4113-822a-add689f3e706",
+      "typeId": "type-phase",
+      "title": "",
+      "startDate": "2026-09-07",
+      "endDate": "2026-10-02",
+      "color": "#b7ff59",
+      "zIndex": 68,
+      "updatedAt": "2026-05-26T21:40:08.090Z"
+    },
+    {
+      "id": "aae3518c-3e18-4969-b589-ef6d88ee6e15",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-anoop",
+      "managerTimelineId": "",
+      "unassignedManagerId": "",
+      "initiativeId": "init-cancel",
+      "typeId": "66100a00-5a3a-4fbb-8be3-228957a8697e",
+      "title": "Hi-fi Review",
+      "startDate": "2026-05-28",
+      "endDate": "2026-05-29",
+      "color": "#030303",
+      "zIndex": 69,
+      "updatedAt": "2026-05-27T17:59:34.032Z"
+    },
+    {
+      "id": "684ac9ed-9fed-4782-96bb-949e866d7c11",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-kk",
+      "managerTimelineId": "",
+      "unassignedManagerId": "",
+      "initiativeId": "init-churn",
+      "typeId": "d44f0784-b848-4691-8dae-940221514ed2",
+      "title": "Coding",
+      "startDate": "2026-05-01",
+      "endDate": "2026-06-04",
+      "color": "#6252da",
+      "zIndex": 70,
+      "updatedAt": "2026-05-27T17:59:34.063Z"
+    }
+  ],
+  "views": [
+    {
+      "id": "view-adam-default",
+      "ownerManagerId": "mgr-adam",
+      "name": "Adam Default",
+      "state": {
+        "activeManagerId": "mgr-adam",
+        "selectedManagerIds": [
+          "mgr-adam",
+          "mgr-priya",
+          "mgr-lee"
+        ],
+        "selectedEngineerIds": [],
+        "selectedInitiativeIds": [],
+        "selectedTypeIds": [],
+        "viewMode": "engineer",
+        "zoom": 28,
+        "startDate": "2026-05-01",
+        "endDate": "2026-10-31",
+        "rowOrder": []
+      }
+    }
+  ]
+}

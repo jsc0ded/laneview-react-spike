@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Laneview</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <div class="title-block">
+          <div>
+            <p class="eyebrow">Planning Workspace</p>
+            <h1>Laneview</h1>
+          </div>
+          <div class="title-actions">
+            <button id="create-item-button" class="primary-button" type="button">Create</button>
+            <button id="toggle-toolbar" class="ghost-button">Hide Controls</button>
+            <button id="toggle-filters" class="ghost-button">Show Filters</button>
+            <button id="toggle-admin" class="ghost-button">Edit Setup</button>
+          </div>
+        </div>
+
+        <div id="toolbar" class="toolbar">
+          <label>
+            <span>You are</span>
+            <select id="active-manager-select"></select>
+          </label>
+
+          <label>
+            <span>View</span>
+            <select id="view-mode-select">
+              <option value="engineer">By Engineer</option>
+              <option value="initiative">By Initiative</option>
+            </select>
+          </label>
+
+          <label>
+            <span>Start</span>
+            <input id="start-date-input" type="date" />
+          </label>
+
+          <label>
+            <span>End</span>
+            <input id="end-date-input" type="date" />
+          </label>
+
+          <div class="zoom-controls">
+            <span>Zoom</span>
+            <button id="zoom-out" class="ghost-button">-</button>
+            <input id="zoom-range" type="range" min="4" max="56" step="1" />
+            <button id="zoom-in" class="ghost-button">+</button>
+          </div>
+
+          <label class="toggle-control">
+            <span>Show Dates</span>
+            <input id="show-dates-toggle" type="checkbox" />
+          </label>
+
+          <div class="history-controls">
+            <button id="undo-button" class="ghost-button">↶</button>
+            <button id="redo-button" class="ghost-button">↷</button>
+          </div>
+
+          <div class="view-controls">
+            <label>
+              <span>Saved View</span>
+              <select id="saved-view-select"></select>
+            </label>
+            <button id="save-view-button" class="primary-button">Save View</button>
+          </div>
+        </div>
+
+        <div id="picker-row" class="picker-row collapsed-section">
+          <section class="picker-card">
+            <h2>Managers</h2>
+            <div id="manager-filter-list" class="pill-list"></div>
+          </section>
+          <section class="picker-card">
+            <h2>People</h2>
+            <div id="engineer-filter-list" class="pill-list"></div>
+          </section>
+          <section class="picker-card">
+            <h2>Initiatives</h2>
+            <div id="initiative-filter-list" class="pill-list"></div>
+          </section>
+          <section class="picker-card">
+            <h2>Alloction Type</h2>
+            <div id="type-filter-list" class="pill-list"></div>
+          </section>
+        </div>
+      </header>
+
+      <main id="workspace" class="workspace admin-collapsed">
+        <div id="admin-backdrop" class="admin-backdrop hidden"></div>
+        <aside id="admin-panel" class="admin-panel hidden">
+          <div class="admin-header">
+            <h2>Setup</h2>
+            <div class="admin-actions">
+              <button id="close-admin" class="ghost-button compact-icon-button" type="button" aria-label="Close">×</button>
+            </div>
+          </div>
+
+          <div class="admin-tabs">
+            <button id="admin-tab-calendar" class="ghost-button admin-tab-button active" type="button">Calendar</button>
+            <button id="admin-tab-people" class="ghost-button admin-tab-button" type="button">People</button>
+            <button id="admin-tab-types" class="ghost-button admin-tab-button" type="button">Allocation Types</button>
+          </div>
+
+          <section class="admin-section" data-admin-tab="calendar">
+            <div class="section-header">
+              <h3>Global Timeline</h3>
+            </div>
+            <div class="settings-grid">
+              <label>
+                <span>Quarter starts in</span>
+                <select id="quarter-start-month"></select>
+              </label>
+              <label>
+                <span>Quarter base color</span>
+                <input id="quarter-base-color" type="color" />
+              </label>
+            </div>
+          </section>
+
+          <section class="admin-section" data-admin-tab="calendar">
+            <div class="section-header">
+              <h3>Holidays</h3>
+              <button id="add-holiday-button" class="ghost-button icon-button compact-icon-button" aria-label="Add holiday" title="Add holiday">+</button>
+            </div>
+            <div id="holidays-editor" class="editor-list"></div>
+          </section>
+
+          <section class="admin-section" data-admin-tab="people">
+            <div class="section-header">
+              <h3>Managers</h3>
+              <button id="add-manager-button" class="ghost-button icon-button compact-icon-button" aria-label="Add manager" title="Add manager">+</button>
+            </div>
+            <div id="managers-editor" class="editor-list"></div>
+          </section>
+
+          <section class="admin-section" data-admin-tab="people">
+            <div class="section-header">
+              <h3>Engineers</h3>
+              <button id="add-engineer-button" class="ghost-button icon-button compact-icon-button" aria-label="Add engineer" title="Add engineer">+</button>
+            </div>
+            <div id="engineers-editor" class="editor-list"></div>
+          </section>
+
+          <section class="admin-section" data-admin-tab="types">
+            <div class="section-header">
+              <h3>Alloction Type</h3>
+              <button id="add-item-type-button" class="ghost-button icon-button compact-icon-button" aria-label="Add alloction type" title="Add alloction type">+</button>
+            </div>
+            <div id="item-types-editor" class="editor-list"></div>
+          </section>
+        </aside>
+
+        <section class="board-shell">
+          <div id="status-strip" class="status-strip">
+            <span id="sync-status">Connecting…</span>
+            <span id="live-status">Live updates on</span>
+          </div>
+
+          <div id="timeline-shell" class="timeline-shell">
+            <div id="timeline-board" class="timeline-board"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <div id="create-item-backdrop" class="dialog-backdrop hidden"></div>
+    <div id="create-item-dialog" class="create-dialog hidden">
+      <div class="popover-header create-dialog-header">
+        <strong>Create Timeline Item</strong>
+        <button id="create-item-close" class="ghost-button compact-icon-button" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="popover-grid">
+        <label class="full">
+          <span class="muted">Allocation Type</span>
+          <select id="create-item-type"></select>
+        </label>
+        <label>
+          <span class="muted">Manager</span>
+          <select id="create-item-manager"></select>
+        </label>
+        <label id="create-initiative-select-label" class="full">
+          <span class="muted">Initiative</span>
+          <select id="create-item-initiative"></select>
+        </label>
+        <label id="create-title-label" class="full">
+          <span class="muted">Title</span>
+          <input id="create-item-title" type="text" />
+        </label>
+        <label class="full">
+          <span class="muted">Person</span>
+          <select id="create-item-engineer"></select>
+        </label>
+        <label>
+          <span class="muted">Start</span>
+          <input id="create-item-start" type="date" />
+        </label>
+        <label>
+          <span class="muted">End</span>
+          <input id="create-item-end" type="date" />
+        </label>
+        <label class="hidden">
+          <span class="muted">Color</span>
+          <input id="create-item-color" type="color" />
+        </label>
+      </div>
+      <div class="popover-actions">
+        <div class="button-row"></div>
+        <div class="button-row">
+          <button id="create-item-submit" class="primary-button" type="button">Create</button>
+        </div>
+      </div>
+    </div>
+    <div id="holiday-dialog-backdrop" class="dialog-backdrop hidden"></div>
+    <div id="holiday-dialog" class="create-dialog holiday-dialog hidden">
+      <div class="popover-header create-dialog-header">
+        <strong>Add Holiday</strong>
+        <button id="holiday-dialog-close" class="ghost-button compact-icon-button" type="button" aria-label="Close">×</button>
+      </div>
+      <div class="popover-grid">
+        <label class="full">
+          <span class="muted">Date</span>
+          <input id="holiday-date-input" type="date" />
+        </label>
+      </div>
+      <div class="popover-actions">
+        <div class="button-row"></div>
+        <div class="button-row">
+          <button id="holiday-dialog-submit" class="primary-button" type="button">Add Holiday</button>
+        </div>
+      </div>
+    </div>
+    <div id="popover" class="popover hidden"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

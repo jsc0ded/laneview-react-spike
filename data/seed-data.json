@@ -1,0 +1,454 @@
+{
+  "meta": {
+    "revision": 1,
+    "updatedAt": "2026-05-21T12:00:00.000Z"
+  },
+  "settings": {
+    "quarterStartMonth": 2,
+    "quarterBaseColor": "#38c3e6",
+    "defaultViewStart": "2026-05-01",
+    "defaultViewEnd": "2026-10-31",
+    "holidays": []
+  },
+  "managers": [
+    {
+      "id": "mgr-adam",
+      "name": "Adam",
+      "color": "#10b981"
+    },
+    {
+      "id": "mgr-priya",
+      "name": "Priya",
+      "color": "#8b5cf6"
+    },
+    {
+      "id": "mgr-lee",
+      "name": "Lee",
+      "color": "#f97316"
+    }
+  ],
+  "engineers": [
+    { "id": "eng-jacob", "name": "Jacob", "color": "#9b72ff", "managerId": "mgr-adam" },
+    { "id": "eng-son", "name": "Son", "color": "#16a34a", "managerId": "mgr-adam" },
+    { "id": "eng-nan", "name": "Nan", "color": "#3157ff", "managerId": "mgr-adam" },
+    { "id": "eng-louis", "name": "Louis", "color": "#ff42c1", "managerId": "mgr-adam" },
+    { "id": "eng-vu", "name": "Vu", "color": "#d76bff", "managerId": "mgr-priya" },
+    { "id": "eng-kk", "name": "KK", "color": "#d4a11d", "managerId": "mgr-priya" },
+    { "id": "eng-george", "name": "George", "color": "#0ea5c6", "managerId": "mgr-adam" },
+    { "id": "eng-tim", "name": "Tim", "color": "#a3a3a3", "managerId": "mgr-lee" },
+    { "id": "eng-anoop", "name": "Anoop", "color": "#16a34a", "managerId": "mgr-adam" }
+  ],
+  "initiatives": [
+    { "id": "init-parental", "name": "Parental Leave Coverage", "color": "#efeafe" },
+    { "id": "init-center", "name": "Sub Center Payment", "color": "#d9f7e5" },
+    { "id": "init-directs", "name": "Self Serve Upgrade for Directs", "color": "#dfe7ff" },
+    { "id": "init-trial", "name": "Trial Overhaul M4", "color": "#fde7f6" },
+    { "id": "init-unlimited", "name": "Unlimited Trial Plan", "color": "#efe7ff" },
+    { "id": "init-churn", "name": "Partial Churn", "color": "#fff5cd" },
+    { "id": "init-multi", "name": "Multi-account/Enterprise Credit", "color": "#dff4fb" },
+    { "id": "init-cancel", "name": "Self Serve Cancel for Directs", "color": "#d7f5e7" }
+  ],
+  "itemTypes": [
+    {
+      "id": "type-initiative",
+      "name": "Initiative",
+      "color": "#10b981",
+      "height": 42,
+      "transparency": 1,
+      "kind": "range"
+    },
+    {
+      "id": "type-phase",
+      "name": "Phase/Test Window",
+      "color": "#b7ff59",
+      "height": 30,
+      "transparency": 0.92,
+      "kind": "range"
+    },
+    {
+      "id": "type-pto",
+      "name": "PTO",
+      "color": "#ff5a5f",
+      "height": 34,
+      "transparency": 1,
+      "kind": "range"
+    },
+    {
+      "id": "type-milestone",
+      "name": "Milestone",
+      "color": "#7ed957",
+      "height": 22,
+      "transparency": 1,
+      "kind": "point"
+    },
+    {
+      "id": "type-note",
+      "name": "Note/Blocker",
+      "color": "#f97316",
+      "height": 26,
+      "transparency": 0.95,
+      "kind": "range"
+    }
+  ],
+  "items": [
+    {
+      "id": "item-jacob-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-jacob",
+      "initiativeId": "init-parental",
+      "typeId": "type-initiative",
+      "title": "Parental Leave Coverage",
+      "startDate": "2026-04-27",
+      "endDate": "2026-09-04",
+      "zIndex": 10
+    },
+    {
+      "id": "item-jacob-pto",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-jacob",
+      "initiativeId": "init-parental",
+      "typeId": "type-pto",
+      "title": "Parental Leave 4/27 - 9/4",
+      "startDate": "2026-05-14",
+      "endDate": "2026-08-14",
+      "zIndex": 30
+    },
+    {
+      "id": "item-jacob-holiday",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-jacob",
+      "initiativeId": "init-parental",
+      "typeId": "type-pto",
+      "title": "Holidays",
+      "startDate": "2026-12-20",
+      "endDate": "2027-01-05",
+      "zIndex": 40
+    },
+    {
+      "id": "item-son-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-son",
+      "initiativeId": "init-center",
+      "typeId": "type-initiative",
+      "title": "Sub Center Payment",
+      "startDate": "2026-05-01",
+      "endDate": "2026-06-25",
+      "zIndex": 10
+    },
+    {
+      "id": "item-son-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-son",
+      "initiativeId": "init-center",
+      "typeId": "type-phase",
+      "title": "SIT",
+      "startDate": "2026-05-24",
+      "endDate": "2026-06-03",
+      "zIndex": 20
+    },
+    {
+      "id": "item-son-pto",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-son",
+      "initiativeId": "init-center",
+      "typeId": "type-pto",
+      "title": "5/15 - 6/24",
+      "startDate": "2026-05-15",
+      "endDate": "2026-06-24",
+      "zIndex": 30
+    },
+    {
+      "id": "item-nan-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "init-directs",
+      "typeId": "type-initiative",
+      "title": "Self Serve Upgrade for Directs",
+      "startDate": "2026-05-01",
+      "endDate": "2026-08-20",
+      "zIndex": 10
+    },
+    {
+      "id": "item-nan-blackout",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "init-directs",
+      "typeId": "type-pto",
+      "title": "5/26 - 5/31",
+      "startDate": "2026-05-26",
+      "endDate": "2026-05-31",
+      "zIndex": 30
+    },
+    {
+      "id": "item-nan-milestone",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "init-directs",
+      "typeId": "type-milestone",
+      "title": "OC",
+      "startDate": "2026-06-02",
+      "zIndex": 40
+    },
+    {
+      "id": "item-nan-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-nan",
+      "initiativeId": "init-directs",
+      "typeId": "type-phase",
+      "title": "SIT 7/10 - 31",
+      "startDate": "2026-07-10",
+      "endDate": "2026-07-31",
+      "zIndex": 25
+    },
+    {
+      "id": "item-louis-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "initiativeId": "init-trial",
+      "typeId": "type-initiative",
+      "title": "Trial Overhaul M4",
+      "startDate": "2026-05-01",
+      "endDate": "2026-06-15",
+      "zIndex": 10
+    },
+    {
+      "id": "item-louis-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "initiativeId": "init-trial",
+      "typeId": "type-phase",
+      "title": "SIT 4/20 - 5/19",
+      "startDate": "2026-05-10",
+      "endDate": "2026-05-19",
+      "zIndex": 20
+    },
+    {
+      "id": "item-louis-uat",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "initiativeId": "init-trial",
+      "typeId": "type-phase",
+      "title": "UAT",
+      "startDate": "2026-05-28",
+      "endDate": "2026-06-08",
+      "zIndex": 25
+    },
+    {
+      "id": "item-louis-pto",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-louis",
+      "initiativeId": "init-trial",
+      "typeId": "type-pto",
+      "title": "6/15 - 7/5",
+      "startDate": "2026-06-15",
+      "endDate": "2026-07-05",
+      "zIndex": 30
+    },
+    {
+      "id": "item-vu-init",
+      "managerId": "mgr-priya",
+      "engineerId": "eng-vu",
+      "initiativeId": "init-unlimited",
+      "typeId": "type-initiative",
+      "title": "Unlimited Trial Plan",
+      "startDate": "2026-05-01",
+      "endDate": "2026-07-15",
+      "zIndex": 10
+    },
+    {
+      "id": "item-vu-sit",
+      "managerId": "mgr-priya",
+      "engineerId": "eng-vu",
+      "initiativeId": "init-unlimited",
+      "typeId": "type-phase",
+      "title": "SIT 5/26 - 6/8",
+      "startDate": "2026-05-26",
+      "endDate": "2026-06-08",
+      "zIndex": 20
+    },
+    {
+      "id": "item-vu-note",
+      "managerId": "mgr-priya",
+      "engineerId": "eng-vu",
+      "initiativeId": "init-unlimited",
+      "typeId": "type-note",
+      "title": "OOO",
+      "startDate": "2026-06-13",
+      "endDate": "2026-06-28",
+      "zIndex": 30
+    },
+    {
+      "id": "item-kk-init",
+      "managerId": "mgr-priya",
+      "engineerId": "eng-kk",
+      "initiativeId": "init-churn",
+      "typeId": "type-initiative",
+      "title": "Partial Churn",
+      "startDate": "2026-05-01",
+      "endDate": "2026-06-20",
+      "zIndex": 10
+    },
+    {
+      "id": "item-kk-note",
+      "managerId": "mgr-priya",
+      "engineerId": "eng-kk",
+      "initiativeId": "init-churn",
+      "typeId": "type-note",
+      "title": "OOO",
+      "startDate": "2026-05-11",
+      "endDate": "2026-05-19",
+      "zIndex": 20
+    },
+    {
+      "id": "item-kk-sit",
+      "managerId": "mgr-priya",
+      "engineerId": "eng-kk",
+      "initiativeId": "init-churn",
+      "typeId": "type-phase",
+      "title": "SIT 6/8 - 6/21",
+      "startDate": "2026-06-08",
+      "endDate": "2026-06-21",
+      "zIndex": 25
+    },
+    {
+      "id": "item-george-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "init-multi",
+      "typeId": "type-initiative",
+      "title": "Multi-account/Enterprise Credit",
+      "startDate": "2026-05-01",
+      "endDate": "2026-08-04",
+      "zIndex": 10
+    },
+    {
+      "id": "item-george-pto",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "init-multi",
+      "typeId": "type-pto",
+      "title": "5/8 - 25",
+      "startDate": "2026-05-08",
+      "endDate": "2026-05-25",
+      "zIndex": 20
+    },
+    {
+      "id": "item-george-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "init-multi",
+      "typeId": "type-phase",
+      "title": "SIT 6/5 - 7/2",
+      "startDate": "2026-06-05",
+      "endDate": "2026-07-02",
+      "zIndex": 25
+    },
+    {
+      "id": "item-george-uat",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-george",
+      "initiativeId": "init-multi",
+      "typeId": "type-phase",
+      "title": "UAT",
+      "startDate": "2026-07-03",
+      "endDate": "2026-07-14",
+      "zIndex": 26
+    },
+    {
+      "id": "item-tim-init",
+      "managerId": "mgr-lee",
+      "engineerId": "eng-tim",
+      "initiativeId": "init-multi",
+      "typeId": "type-initiative",
+      "title": "Multi-account/Enterprise Credit",
+      "startDate": "2026-05-01",
+      "endDate": "2026-08-04",
+      "zIndex": 10
+    },
+    {
+      "id": "item-tim-pto",
+      "managerId": "mgr-lee",
+      "engineerId": "eng-tim",
+      "initiativeId": "init-multi",
+      "typeId": "type-pto",
+      "title": "5/15 - 25",
+      "startDate": "2026-05-15",
+      "endDate": "2026-05-25",
+      "zIndex": 20
+    },
+    {
+      "id": "item-tim-sit",
+      "managerId": "mgr-lee",
+      "engineerId": "eng-tim",
+      "initiativeId": "init-multi",
+      "typeId": "type-phase",
+      "title": "SIT 6/5 - 7/2",
+      "startDate": "2026-06-05",
+      "endDate": "2026-07-02",
+      "zIndex": 25
+    },
+    {
+      "id": "item-tim-uat",
+      "managerId": "mgr-lee",
+      "engineerId": "eng-tim",
+      "initiativeId": "init-multi",
+      "typeId": "type-phase",
+      "title": "UAT",
+      "startDate": "2026-07-03",
+      "endDate": "2026-07-14",
+      "zIndex": 26
+    },
+    {
+      "id": "item-anoop-init",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-anoop",
+      "initiativeId": "init-cancel",
+      "typeId": "type-initiative",
+      "title": "Self Serve Cancel for Directs",
+      "startDate": "2026-05-15",
+      "endDate": "2026-09-06",
+      "zIndex": 10
+    },
+    {
+      "id": "item-anoop-note",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-anoop",
+      "initiativeId": "init-cancel",
+      "typeId": "type-note",
+      "title": "OOO",
+      "startDate": "2026-07-02",
+      "endDate": "2026-07-12",
+      "zIndex": 25
+    },
+    {
+      "id": "item-anoop-sit",
+      "managerId": "mgr-adam",
+      "engineerId": "eng-anoop",
+      "initiativeId": "init-cancel",
+      "typeId": "type-phase",
+      "title": "SIT 8/7 - 9/6",
+      "startDate": "2026-08-07",
+      "endDate": "2026-09-06",
+      "zIndex": 30
+    }
+  ],
+  "views": [
+    {
+      "id": "view-adam-default",
+      "ownerManagerId": "mgr-adam",
+      "name": "Adam Default",
+      "state": {
+        "activeManagerId": "mgr-adam",
+        "selectedManagerIds": ["mgr-adam", "mgr-priya", "mgr-lee"],
+        "selectedEngineerIds": [],
+        "selectedInitiativeIds": [],
+        "selectedTypeIds": [],
+        "viewMode": "engineer",
+        "zoom": 12,
+        "startDate": "2026-05-01",
+        "endDate": "2026-10-31",
+        "rowOrder": []
+      }
+    }
+  ]
+}
